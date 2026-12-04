@@ -10,7 +10,7 @@ class ClienteModel:
         return self.db.call_procedure("sp_GetAllClientes")
 
     def get_by_id(self, cliente_id: int):
-        return self.db.call_procedure("sp_GetCliente", (cliente_id,))
+        return self.db.call_procedure("sp_GetClienteById", (cliente_id,))
 
     def insert(
         self,
